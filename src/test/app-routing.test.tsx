@@ -42,4 +42,15 @@ describe("App routing", () => {
     expect(matches.at(-1)?.routeId).toBe("/blogs_/$slug");
     expect(post?.image).toBe("/images/blogs/registered-nikah-khawan-karachi.jpg");
   });
+
+  it("resolves the urgent Karachi Nikah service guide route and data", () => {
+    const slug = "urgent-same-day-nikah-service-karachi-guide";
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    const matches = router.matchRoutes(`/blogs/${slug}`);
+    const post = getBlogBySlug(slug);
+
+    expect(matches.at(-1)?.routeId).toBe("/blogs_/$slug");
+    expect(post?.image).toBe("/images/blogs/urgent-nikah-service-karachi.jpg");
+  });
 });
