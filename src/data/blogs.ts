@@ -41,6 +41,150 @@ export interface BlogPost {
 
 export const BLOGS_DATA: BlogPost[] = [
   {
+    id: "mofa-attestation-apostille-marriage-certificate-karachi-guide",
+    slug: "mofa-attestation-apostille-marriage-certificate-karachi-guide",
+    title:
+      "MOFA Attestation & Apostille for Marriage Certificate in Karachi: Spouse Visa Guide (2026)",
+    urduTitle:
+      "کراچی میں نکاح نامہ اور نادرا میرج سرٹیفکیٹ کی موفا تصدیق اور اپوسٹیل: اسپاؤس ویزا کے لیے مکمل قانونی رہنمائی",
+    metaDescription:
+      "Complete 2026 guide to MOFA attestation and Hague Apostille for Nikahnama & NADRA Marriage Certificate (MRC) in Karachi for UK, USA, Canada, Schengen & UAE visas.",
+    category: "Legal Documentation",
+    readTime: "9 min read",
+    date: "December 2026",
+    updatedDate: "December 2026",
+    author: {
+      name: "Advocate Tariq Mahmood",
+      role: "High Court Advocate & Matrimonial Legal Counsel",
+      avatar: "/logo.webp",
+    },
+    image: "/images/blogs/mofa-attestation-marriage-certificate-karachi.jpg",
+    imageAlt:
+      "Official Pakistani Marriage Registration Certificate with security QR code alongside passport, brass notary seal, and fountain pen on legal chamber desk",
+    imageCaption:
+      "Preparing your NADRA Computerized Marriage Registration Certificate (MRC) and certified Nikahnama for MOFA Apostille or Embassy Legalization in Karachi.",
+    badge: "MOFA & Apostille Guide",
+    excerpt:
+      "Planning a UK, USA, Canada, Schengen, or Gulf spouse visa from Karachi? An unattested Nikahnama—or a single spelling mismatch between your NADRA MRC and passport—can delay immigration for months. This authoritative legal guide explains MOFA attestation at Shahrah-e-Faisal, Hague Apostille via apostille.mofa.gov.pk, Urdu-to-English Nikahnama translation, and how to prevent embassy rejections.",
+    keyTakeaways: [
+      "Foreign embassies require your manual Urdu Nikahnama to be digitized first into a Union Council Computerized NADRA Marriage Registration Certificate (MRC) before MOFA attestation or Apostille.",
+      "Under Pakistan's Hague Apostille framework (apostille.mofa.gov.pk), Hague member destinations such as the UK, USA, Canada, Schengen states, and Saudi Arabia accept a MOFA Apostille instead of traditional embassy legalization.",
+      "Non-Hague countries (including the UAE, Qatar, and Kuwait) still require standard MOFA attestation followed by destination embassy/consulate attestation.",
+      "Name spellings, father's names, CNIC numbers, and marriage dates must match letter-for-letter across your Form II Nikahnama, NADRA MRC, and passports—or MOFA database verification will reject the application.",
+    ],
+    sections: [
+      {
+        heading: "1. Why MOFA Attestation or Apostille Is Mandatory for Overseas Visas",
+        paragraphs: [
+          "Signing a Nikahnama on your wedding day establishes your marriage under Islamic Shariah and Pakistani law, but foreign immigration authorities—such as UK Visas and Immigration (UKVI), USCIS in the United States, IRCC in Canada, Schengen consulates, and GCC ministries—cannot independently verify local Union Council signatures.",
+          "To establish international legal authenticity, your Pakistani marriage documents must be verified by the Ministry of Foreign Affairs (MOFA) Liaison Office in Karachi (located on Main Shahrah-e-Faisal, adjacent to the FTC Building). Depending on the destination country, MOFA issues either a Hague Apostille e-Certificate/sticker or standard consular attestation.",
+        ],
+        callout: {
+          type: "important",
+          title: "Manual Nikahnama Alone Is Not Enough",
+          text: "MOFA's digital verification system cross-checks your marriage record directly against NADRA's Civil Registration Management System (CRMS). You must first register your Form II Nikahnama at the local Union Council and obtain the QR-coded Computerized NADRA Marriage Registration Certificate (MRC).",
+        },
+      },
+      {
+        heading: "2. Hague Apostille vs. Standard MOFA Attestation: Which Do You Need?",
+        paragraphs: [
+          "Since Pakistan implemented the Hague Apostille Convention, applicants in Karachi often confuse standard MOFA attestation with an Apostille certificate. Selecting the wrong track wastes both fees and visa timelines:",
+        ],
+        bulletPoints: [
+          "Hague Apostille Track (apostille.mofa.gov.pk): Used for Hague Apostille Convention member states—including the United Kingdom, United States, Canada, Germany, France, Italy, Spain, Australia, and Saudi Arabia. Once MOFA issues the Apostille, you generally do NOT need separate embassy legalization for that document.",
+          "Standard MOFA + Embassy Legalization Track: Required for non-Hague destinations such as the United Arab Emirates (UAE), Qatar, and Kuwait. Documents are attested by MOFA first and then submitted to the respective embassy or consulate (and where applicable, UAE MOFA upon arrival).",
+          "Confirm Destination Visa Checklist: Some immigration portals still ask for BOTH the attested bilingual NADRA MRC and a MOFA-attested certified English translation of the original Urdu Form II Nikahnama (especially when demonstrating Haq-Mehr or prior marital status).",
+        ],
+      },
+      {
+        heading: "3. Step-by-Step Process at MOFA Karachi (Shahrah-e-Faisal) & Courier Portal",
+        paragraphs: [
+          "Obtaining MOFA Apostille or attestation in Karachi follows a structured digital and verification workflow:",
+        ],
+        bulletPoints: [
+          "Step 1 — Verify Union Council & NADRA CRMS Registration: Ensure your registered Nikah Khawan has deposited Copy 1 of your Form II Nikahnama at the relevant Karachi Union Council and that your Computerized NADRA MRC displays a clear, scannable QR code and matching CNICs.",
+          "Step 2 — Prepare Certified Nikahnama Translation (If Required): If your visa checklist requests the full Nikahnama alongside the NADRA MRC, have an authorized legal translator prepare a clean English translation bound with a copy of the original Urdu Form II.",
+          "Step 3 — Submit Online Application & Fee Challan: Register on the official MOFA portal (apostille.mofa.gov.pk for Apostille applications), select the destination country, enter certificate details, and pay the prescribed government fee challan (PKR 3,000 per personal document, subject to official MOFA schedule updates).",
+          "Step 4 — Document Drop-Off via Authorized Courier or Scheduled Slot: Submit original documents through MOFA-designated courier collection centers or scheduled Liaison Office submission channels on Shahrah-e-Faisal, Karachi, as walk-in vs. courier rules are periodically updated on the MOFA portal.",
+          "Step 5 — Database Verification & Collection: MOFA verifies the certificate against NADRA/Union Council records and affixes the verifiable Apostille or attestation stamp before returning your documents.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Verify Both Spouses' CNIC Marital Status Before Applying",
+          text: "Update both spouses' NADRA CNICs/Smart Cards (or NICOPs) and obtain an updated Family Registration Certificate (FRC) showing 'Married' status—many embassies cross-check your FRC alongside the attested NADRA MRC.",
+        },
+      },
+      {
+        heading: "4. 5 Pre-Attestation Mistakes That Cause MOFA or Embassy Rejections",
+        paragraphs: [
+          "In our legal practice in Karachi, over 70% of delayed spouse visa files stem from preventable clerical errors made on the wedding day rather than at the embassy itself:",
+        ],
+        bulletPoints: [
+          "Name or Parentage Spelling Mismatches: 'Muhammad' vs. 'Mohammad', missing middle names, or discrepancies between the Urdu Nikahnama, NADRA MRC, and international passports.",
+          "Unregistered or Counterfeit Nikahnama Books: If an unlicensed reciter used an unnumbered sheet without a valid Union Council Nikah Registrar license, the Union Council cannot enter it into CRMS—halting MOFA verification entirely.",
+          "Incorrect Marriage Date or Hijri/Gregorian Conflict: Discrepancies between Column 12 of the Nikahnama and the date printed on the NADRA MRC trigger immediate administrative holds.",
+          "Unattested Prior Divorce / Death Proof: For divorced or widowed applicants, foreign embassies closely verify that the prior marriage was lawfully terminated (NADRA Talaqnama or Death Certificate) BEFORE the new Nikah date.",
+          "Missing Section 6 Permission (Second Marriage): Under Section 6 of the Muslim Family Laws Ordinance 1961, contracting a second marriage without Arbitration Council written permission in Column 21 invites severe visa refusal.",
+        ],
+      },
+      {
+        heading: "5. Special Considerations for Online Nikah & Overseas Couples",
+        paragraphs: [
+          "Couples who solemnized an Online Nikah from the UK, USA, Canada, or Gulf—or a Haramain Nikah in Makkah or Madinah—frequently ask whether their marriage certificate qualifies for MOFA Apostille.",
+          "The answer is yes, provided the Nikah was conducted by a Government Registered Pakistani Nikah Registrar with proper Wakeel (Tawkeel-e-Nikah) documentation, two physical witnesses, and official Union Council CRMS entry. The resulting NADRA MRC is identical to an in-person Karachi registration and is fully eligible for MOFA Apostille and embassy submission.",
+        ],
+      },
+      {
+        heading: "6. How Our Karachi Legal & Registrar Team Streamlines Everything",
+        paragraphs: [
+          "Rather than navigating Union Council queues, translation offices, and legal rectifications alone, our integrated team—combining Government Registered Nikah Registrars (led by Qazi M. Rizwan and Maulana Abdul Rehman) with High Court Matrimonial Advocates (led by Advocate Tariq Mahmood)—handles your paperwork end-to-end:",
+        ],
+        bulletPoints: [
+          "Zero-Error Form II Drafting & Union Council Filing: We match every letter of your Form II Nikahnama to your passports and CNICs from day one.",
+          "Priority NADRA MRC Issuance: Normal Union Council processing takes 3 to 5 working days, with expedited 24 to 48 hour facilitation available for urgent visa deadlines.",
+          "Rectification of Old or Flawed Nikahnamas: If an earlier marriage record contains spelling errors or was never entered into CRMS, our advocates handle formal Union Council rectification or Family Court declarations.",
+          "Certified Translation & MOFA/Embassy Readiness Review: Complete pre-submission audit of your Nikahnama, NADRA MRC, FRC, and affidavits so your spouse visa file passes first-time scrutiny.",
+        ],
+        callout: {
+          type: "quote",
+          title: "Protect Your Marriage Record Globally",
+          text: "A marriage certificate is only as strong as the legal accuracy behind it. Proper Union Council registration and MOFA verification turn your sacred Nikah into an internationally respected legal credential.",
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: "Can MOFA Karachi attest a manual handwritten Urdu Nikahnama directly?",
+        a: "No. MOFA generally requires your manual Form II Nikahnama to be registered at the local Union Council and accompanied by the Computerized NADRA Marriage Registration Certificate (MRC) with QR verification—plus a certified English translation if you also need the Nikahnama attested.",
+      },
+      {
+        q: "What is the difference between MOFA attestation and a Hague Apostille?",
+        a: "A Hague Apostille (applied via apostille.mofa.gov.pk) is used for Hague Convention countries like the UK, USA, Canada, Schengen states, and Saudi Arabia, eliminating further embassy legalization. Standard MOFA attestation is required for non-Hague countries such as the UAE, Qatar, and Kuwait, followed by embassy attestation.",
+      },
+      {
+        q: "Where is the MOFA office located in Karachi?",
+        a: "The Ministry of Foreign Affairs (MOFA) Liaison Office in Karachi is located on Main Shahrah-e-Faisal, adjacent to the FTC Building. Always check the live MOFA portal for current authorized courier drop-off vs. appointment rules before visiting.",
+      },
+      {
+        q: "How much is the official MOFA Apostille fee for a marriage certificate?",
+        a: "According to the official MOFA Apostille fee schedule, the standard government fee for personal documents such as a marriage certificate is PKR 3,000 per document (subject to periodic official updates), payable via the portal-generated challan.",
+      },
+      {
+        q: "What if there is a spelling mistake on my Nikahnama or NADRA MRC before MOFA submission?",
+        a: "Do not submit mismatched documents to MOFA or an embassy. Our High Court advocates and licensed Nikah Registrars can assist with formal Union Council record rectification and corrected NADRA MRC re-issuance first.",
+      },
+      {
+        q: "Is an Online Nikah certificate eligible for MOFA Apostille and UK/USA spouse visas?",
+        a: "Yes. When solemnized by a licensed Pakistani Nikah Registrar with valid Wakeel authorization and registered in the Union Council CRMS database, the resulting NADRA MRC is completely standard and eligible for MOFA Apostille and foreign embassy acceptance.",
+      },
+    ],
+    relatedSlugs: [
+      "nadra-marriage-certificate-karachi-guide",
+      "nikahnama-columns-explained-pakistan-guide",
+      "is-online-nikah-valid-in-islam-shariah-conditions",
+    ],
+  },
+  {
     id: "urgent-same-day-nikah-service-karachi-guide",
     slug: "urgent-same-day-nikah-service-karachi-guide",
     title:

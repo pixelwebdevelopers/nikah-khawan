@@ -53,4 +53,15 @@ describe("App routing", () => {
     expect(matches.at(-1)?.routeId).toBe("/blogs_/$slug");
     expect(post?.image).toBe("/images/blogs/urgent-nikah-service-karachi.jpg");
   });
+
+  it("resolves the MOFA attestation and Apostille guide route and data", () => {
+    const slug = "mofa-attestation-apostille-marriage-certificate-karachi-guide";
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    const matches = router.matchRoutes(`/blogs/${slug}`);
+    const post = getBlogBySlug(slug);
+
+    expect(matches.at(-1)?.routeId).toBe("/blogs_/$slug");
+    expect(post?.image).toBe("/images/blogs/mofa-attestation-marriage-certificate-karachi.jpg");
+  });
 });

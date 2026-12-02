@@ -101,9 +101,15 @@
   <!-- Resources, Q&A and Corporate Pages -->
   <url>
     <loc>https://www.nikahkhawan.com/blogs</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.nikahkhawan.com/blogs/mofa-attestation-apostille-marriage-certificate-karachi-guide</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.nikahkhawan.com/blogs/urgent-same-day-nikah-service-karachi-guide</loc>
