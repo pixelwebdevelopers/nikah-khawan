@@ -41,6 +41,156 @@ export interface BlogPost {
 
 export const BLOGS_DATA: BlogPost[] = [
   {
+    id: "best-mosques-for-nikah-in-karachi-permissions-timings-etiquette",
+    slug: "best-mosques-for-nikah-in-karachi-permissions-timings-etiquette",
+    title:
+      "Best Mosques for Nikah in Karachi (DHA, Clifton, Gulshan & Nazimabad): Permissions, Timings & Etiquette",
+    urduTitle:
+      "کراچی کی بہترین مساجد برائے نکاح (ڈیفنس، کلفٹن، گلشن اور ناظم آباد): اجازت، اوقاتِ کار اور مسنون آداب",
+    metaDescription:
+      "Complete 2026 guide to Masjid Nikah in Karachi: top mosques in DHA, Clifton, Gulshan-e-Iqbal & North Nazimabad, committee permissions, prayer timings, and on-site registration.",
+    category: "Sunnah & Traditions",
+    readTime: "8 min read",
+    date: "December 2026",
+    updatedDate: "December 2026",
+    author: {
+      name: "Maulana Abdul Rehman",
+      role: "Islamic Scholar & Registered Nikah Khawan",
+      avatar: "/logo.webp",
+    },
+    image: "/images/blogs/best-mosques-nikah-karachi.jpg",
+    imageAlt:
+      "Sunlit white-marble Karachi mosque prayer hall with emerald prayer carpets, open Form II Nikah register, fountain pen, and brass tray of dates and almonds",
+    imageCaption:
+      "Combining Prophetic Sunnah simplicity in Karachi's landmark Masajid with immediate on-site Form II government registration.",
+    badge: "Karachi Masjid Guide",
+    excerpt:
+      "Planning a dignified, Sunnah-centered Masjid Nikah in Karachi? From Masjid-e-Tooba and Masjid-e-Sultan in DHA to Bait-ul-Mukarram in Gulshan-e-Iqbal and Masjid-e-Anwar in North Nazimabad, this practical guide covers mosque committee permissions, ideal prayer timings, women's gallery arrangements, date distribution etiquette, and on-site Union Council registration.",
+    keyTakeaways: [
+      "Prominent Karachi mosques such as Masjid-e-Tooba (DHA), Masjid-e-Sultan (DHA Phase 5), Masjid Bait-ul-Mukarram (Gulshan-e-Iqbal), Memon Masjid (Bolton Market & Clifton), Madina Masjid (Tariq Road), and Masjid-e-Anwar (North Nazimabad) welcome peaceful, well-coordinated Nikah ceremonies.",
+      "Always coordinate with the mosque's Imam and management committee at least 3 to 7 days in advance—especially for Friday after Jummah or weekend Asr-to-Maghrib slots.",
+      "Confirm whether the mosque's local Imam holds a valid Union Council Nikah Registrar license; if not, bring a Government Registered Nikah Registrar on-site with the bound 4-copy Form II register.",
+      "Distribute dates (Khajoor) and dry fruits in sealed pouches or outside carpeted prayer halls to preserve mosque cleanliness and sanctity.",
+    ],
+    sections: [
+      {
+        heading: "1. Why More Karachi Families Are Choosing Masjid Nikah Over Lavish Halls",
+        paragraphs: [
+          "Across Karachi—from DHA and Clifton to Gulshan-e-Iqbal, North Nazimabad, and Korangi—families are increasingly returning to the timeless Prophetic tradition of solemnizing Nikah inside a Masjid.",
+          "A mosque ceremony keeps the focus squarely on the sacred Masnoon Khutbah, sincere Ijab-o-Qubool, and collective Dua-e-Khair from pious worshippers, while sparing families from heavy banquet hall curfews, loud music, and unnecessary wedding stress.",
+        ],
+        callout: {
+          type: "quote",
+          title: "Prophetic Guidance on Mosque Solemnization",
+          text: "'Announce this marriage, solemnize it in the mosques, and beat the duff for it.' — Jami` at-Tirmidhi (Hadith 1089)",
+        },
+      },
+      {
+        heading: "2. Top Mosques for Nikah Across Karachi (Area-by-Area Guide)",
+        paragraphs: [
+          "Karachi is blessed with architecturally serene, spacious Jamia Masajid suited for both intimate family gatherings and larger post-prayer congregations. Here are the most sought-after mosques by neighborhood:",
+        ],
+        bulletPoints: [
+          "DHA & Clifton — Masjid-e-Tooba (DHA Phase 2): Famous for its iconic single-dome acoustic hall and peaceful marble courtyard; ideal for dignified daytime or post-Asr ceremonies with ample parking.",
+          "DHA Phase 5 & Clifton — Masjid-e-Sultan & Memon Masjid (Clifton): Well-maintained prayer halls with organized management committees, convenient access for DHA/Clifton families, and dedicated arrangements for family guests.",
+          "Gulshan-e-Iqbal — Masjid Bait-ul-Mukarram: One of Karachi's largest and most respected Jamia Masajid near University Road, featuring expansive prayer spaces, experienced scholars, and separate family/women's sections.",
+          "Tariq Road & PECHS — Madina Masjid (Tariq Road): Centrally located for District East and PECHS families, making it convenient for relatives arriving from across the city.",
+          "North Nazimabad & Central — Masjid-e-Anwar (North Nazimabad): A beloved community landmark offering calm, accessible spaces for North Nazimabad, Nazimabad, and Federal B Area residents.",
+          "Old City & Korangi — Memon Masjid (Bolton Market), Rasheedia Masjid (Korangi Crossing) & Jamia Darul Uloom Masajid: Deeply traditional religious settings with respected scholarly oversight and straightforward community access.",
+        ],
+      },
+      {
+        heading: "3. Mosque Committee Permissions: What to Confirm Before the Wedding Day",
+        paragraphs: [
+          "Never arrive at a major Jamia Masjid with 40 guests unannounced. Every mosque committee maintains schedules for obligatory prayers, Dars-e-Quran, and maintenance. Coordinate these four details 3 to 7 days beforehand:",
+        ],
+        bulletPoints: [
+          "Reserve the Exact Post-Prayer Slot: Request permission from the mosque Mutawalli (administrator) or Pesh-Imam for a specific 20- to 30-minute window immediately following a congregational prayer.",
+          "Clarify Women's Seating & Purdah Access: Confirm whether the mosque has a dedicated women's gallery or chamber where the bride, mother, and female relatives can sit comfortably—or whether the bride's consent will be recorded in a private family vehicle or nearby residence.",
+          "Photography & Videography Policy: Many Karachi mosques strictly prohibit tripods, flash lighting, and commercial camera crews inside the main prayer hall. Verify rules on discreet smartphone photos beforehand so guests are not stopped at the door.",
+          "Confirm Who Brings the Official Form II Register: Not every mosque Imam is a Union Council-licensed Nikah Registrar. Confirm whether the mosque provides an authorized registrar or if your own Government Registered Nikah Registrar will attend on-site.",
+        ],
+        callout: {
+          type: "important",
+          title: "Avoid Delays in Legal Registration",
+          text: "An informal Nikah recited in a mosque without a licensed Nikah Registrar's bound Form II register still requires legal registration afterward. Bringing our Government Registered Nikah Registrar directly to the mosque ensures your Nikahnama is signed, stamped, and handed over immediately after Dua.",
+        },
+      },
+      {
+        heading: "4. Best Prayer Timings for a Mosque Nikah in Karachi",
+        paragraphs: [
+          "Selecting the right prayer slot balances spiritual Barakah, Karachi traffic conditions, and elderly guests' comfort:",
+        ],
+        bulletPoints: [
+          "Friday After Jummah Prayer: The most spiritually cherished and popular slot across Karachi. Because Jummah draws a large congregation, book well in advance and arrive 20 minutes early for parking.",
+          "Between Asr and Maghrib (Weekdays or Weekends): Offers soft afternoon light, cooler temperatures for outdoor courtyard photos, and smooth timing if the family is hosting an evening dinner afterward.",
+          "After Zuhr on Saturdays or Sundays: Ideal for quiet, unhurried family ceremonies with minimal traffic congestion across Shahrah-e-Faisal, DHA, and Gulshan.",
+          "Avoid Maghrib-to-Isha Transitions in Peak Months: During winter when Maghrib and Isha are barely 75 minutes apart, the interval is often too short for Khutbah, signatures, and guest greetings without rushing.",
+        ],
+      },
+      {
+        heading: "5. Sacred Mosque Etiquette (Adab) & Sunnah Date Distribution",
+        paragraphs: [
+          "Preserving the reverence of the House of Allah ensures both spiritual blessings and complete cooperation from mosque management:",
+        ],
+        bulletPoints: [
+          "Modest Dress Code for All Guests: Remind male and female attendees in advance to wear respectful, modest Islamic attire (covering heads for women, avoiding loud perfumes or inappropriate outfits).",
+          "Silent Phones & Low Voices: Switch all mobile phones to silent mode before entering the prayer hall and keep casual chatter outside the sanctuary.",
+          "Hygienic Date & Almond Distribution (Khajoor Taqseem): Rather than scattering loose dates or throwing sweets over prayer carpets, pack dates and almonds in neat individual pouches or distribute them from trays at the mosque exit courtyard.",
+          "Punctuality Around Obligatory Jama'at: Complete guest seating promptly after Sunnah prayers so the ceremony never delays the next Adhan or congregational Iqamah.",
+        ],
+      },
+      {
+        heading: "6. Mandatory Documents & On-Site Nikah Registrar Support",
+        paragraphs: [
+          "Even in the simplest Masjid Nikah, Pakistani statutory law under the Muslim Family Laws Ordinance 1961 and the Sindh Child Marriage Restraint Act 2013 requires complete documentation on-site:",
+        ],
+        bulletPoints: [
+          "Original NADRA CNICs / Smart Cards (plus 2 copies each) of the Groom and Bride confirming both are at least 18 years old.",
+          "Original CNICs of Two Adult Muslim Male Witnesses who will personally attend the ceremony and sign Column 11.",
+          "CNIC Copy of the Bride's Wali (father, brother, or lawful guardian) and 2 passport-size color photos of each spouse.",
+          "Pre-Agreed Haq-Mehr & Columns 17–18 Terms: Confirm the exact PKR or gold amount and any special conditions via WhatsApp beforehand so the registrar pre-fills the Form II book cleanly before arriving at the mosque.",
+        ],
+        callout: {
+          type: "tip",
+          title: "End-to-End Masjid Coordination Across Karachi",
+          text: "Our qualified Islamic Scholars and licensed Nikah Registrars regularly conduct Masjid Nikah ceremonies at Masjid-e-Tooba, Bait-ul-Mukarram, Masjid-e-Sultan, Memon Masjid, Madina Masjid, Masjid-e-Anwar, and neighborhood mosques across Karachi—bringing official registers, seals, and handling Union Council NADRA MRC filing afterward.",
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: "How far in advance should we book a mosque for Nikah in Karachi?",
+        a: "We recommend coordinating with the mosque management at least 3 to 7 days in advance—or 2 weeks ahead for popular Friday after-Jummah slots at Masjid-e-Tooba or Masjid Bait-ul-Mukarram.",
+      },
+      {
+        q: "Can the bride and female family members attend a Masjid Nikah?",
+        a: "Yes. Many prominent Karachi mosques provide dedicated women's prayer halls or galleries with full purdah. Where a mosque lacks a separate female section, the Nikah Registrar and Wali verify the bride's consent comfortably outside in a private area or at home prior to the mosque Khutbah.",
+      },
+      {
+        q: "Do mosques in Karachi provide an official NADRA-registrable Nikahnama?",
+        a: "Only if the mosque's Imam or designated official holds an active Union Council Nikah Registrar license. Otherwise, you should bring a Government Registered Nikah Registrar on-site so the 4-copy Form II register is legally executed and filed with the Union Council.",
+      },
+      {
+        q: "What is the best time of day for a Masjid Nikah in Karachi?",
+        a: "Friday immediately after Jummah prayer is the most blessed and traditional choice, while Saturday or Sunday afternoons between Asr and Maghrib offer calm, unhurried family convenience.",
+      },
+      {
+        q: "Are photography and videos allowed inside Karachi mosques during Nikah?",
+        a: "Policies vary by mosque committee. Most allow discreet, respectful still photos without flash or disruptive camera rigs, while some restrict videography inside the main prayer hall. Always confirm with the mosque administration beforehand.",
+      },
+      {
+        q: "Can your Nikah Khawan coordinate with our neighborhood mosque and bring the register?",
+        a: "Yes. Our licensed Nikah Registrars coordinate timings with mosque Imams across DHA, Clifton, Gulshan-e-Iqbal, North Nazimabad, Korangi, and all Karachi towns, bringing the official Form II register and stamps directly to the mosque.",
+      },
+    ],
+    relatedSlugs: [
+      "sunnah-of-masjid-nikah-blessings-etiquette",
+      "how-to-verify-book-registered-nikah-khawan-karachi",
+      "documents-required-for-nikah-in-karachi-checklist",
+    ],
+  },
+  {
     id: "mofa-attestation-apostille-marriage-certificate-karachi-guide",
     slug: "mofa-attestation-apostille-marriage-certificate-karachi-guide",
     title:

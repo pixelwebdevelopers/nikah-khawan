@@ -64,4 +64,15 @@ describe("App routing", () => {
     expect(matches.at(-1)?.routeId).toBe("/blogs_/$slug");
     expect(post?.image).toBe("/images/blogs/mofa-attestation-marriage-certificate-karachi.jpg");
   });
+
+  it("resolves the Karachi mosques Nikah guide route and data", () => {
+    const slug = "best-mosques-for-nikah-in-karachi-permissions-timings-etiquette";
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    const matches = router.matchRoutes(`/blogs/${slug}`);
+    const post = getBlogBySlug(slug);
+
+    expect(matches.at(-1)?.routeId).toBe("/blogs_/$slug");
+    expect(post?.image).toBe("/images/blogs/best-mosques-nikah-karachi.jpg");
+  });
 });
