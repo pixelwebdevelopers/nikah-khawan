@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import logo from "@/assets/logo.webp";
 import { SITE_CONFIG } from "@/config/site";
+import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 const coreValues = [
   {
@@ -226,7 +227,7 @@ function AboutUsPage() {
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <a
-                href={SITE_CONFIG.whatsappUrl}
+                href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-gold to-champagne px-7 py-3 text-xs sm:text-sm font-bold text-primary shadow-md hover:brightness-105 transition"

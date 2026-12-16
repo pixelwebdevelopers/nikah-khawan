@@ -17,6 +17,7 @@ import {
   HelpCircle,
 } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
+import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export const Route = createFileRoute("/blogs")({
   head: () =>
@@ -246,7 +247,7 @@ function BlogsHubComponent() {
             </p>
             <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
               <a
-                href={SITE_CONFIG.whatsappUrl}
+                href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-gold bg-primary px-8 py-3 text-xs sm:text-sm font-bold text-primary-foreground shadow-soft hover:bg-primary/90 transition"

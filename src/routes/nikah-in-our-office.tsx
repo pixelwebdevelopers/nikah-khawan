@@ -8,7 +8,7 @@ const pageData: ServiceDetailConfig = {
   category: "Karachi Nikah Services",
   title: "Nikah In Our Office",
   h1: "Nikah In Our Office Karachi – Direct Registrar Office Solemnization",
-  urduTitle: "ہمارے سرکاری رجسٹرار دفتر میں نکاح خوانی اور فوری رجسٹریشن",
+  urduTitle: "ہمارے رجسٹرار دفتر میں نکاح خوانی اور فوری رجسٹریشن",
   metaDescription:
     "Official Nikah in Our Office Karachi service. Perform your Nikah at our registrar office in Korangi Crossing, Karachi. Simple, respectful, budget-friendly ceremony with immediate official Nikahnama.",
   heroIntro:

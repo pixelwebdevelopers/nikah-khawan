@@ -19,6 +19,7 @@ import g2 from "@/assets/g2.jpg";
 import g3 from "@/assets/g3.jpg";
 import hero from "@/assets/hero.jpg";
 import { SITE_CONFIG } from "@/config/site";
+import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 const credentials = [
   {
@@ -254,7 +255,7 @@ function ScholarPhotosPage() {
             </p>
             <div className="pt-2 flex flex-wrap justify-center gap-3">
               <a
-                href={SITE_CONFIG.whatsappUrl}
+                href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-gold bg-primary px-7 py-3 text-xs sm:text-sm font-bold text-primary-foreground shadow-md transition hover:-translate-y-0.5"

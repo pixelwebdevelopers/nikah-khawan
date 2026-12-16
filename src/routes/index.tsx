@@ -52,6 +52,7 @@ import LoadingScreen from "@/components/LoadingScreen";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
+import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 const PHONE = "03032924813";
 const PHONE_INT = "+923032924813";
@@ -516,7 +517,7 @@ function Index() {
               {/* CTA Buttons */}
               <div className="mt-7 sm:mt-8 flex flex-wrap gap-3.5 sm:gap-4 items-center">
                 <a
-                  href={WA}
+                  href={buildWhatsAppUrl()}
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Book Nikah ceremony on WhatsApp"
@@ -960,7 +961,7 @@ function Why() {
           </ul>
 
           <div className="mt-8 pt-6 border-t border-gold/20 flex flex-wrap gap-4 items-center">
-            <a href={WA} target="_blank" rel="noreferrer" className={btnPrimary}>
+            <a href={buildWhatsAppUrl()} target="_blank" rel="noreferrer" className={btnPrimary}>
               <MessageCircle className="h-4 w-4 text-champagne" />
               <span>Contact Us Today</span>
             </a>
@@ -1801,7 +1802,12 @@ function Contact() {
           <div className="mt-8 space-y-5">
             {[
               { i: Phone, l: "Call / WhatsApp Helpline", v: PHONE, h: `tel:${PHONE}` },
-              { i: MessageCircle, l: "Instant WhatsApp Chat", v: "Chat 24/7 on WhatsApp", h: WA },
+              {
+                i: MessageCircle,
+                l: "Instant WhatsApp Chat",
+                v: "Chat 24/7 on WhatsApp",
+                h: buildWhatsAppUrl(),
+              },
               { i: Mail, l: "Official Email", v: EMAIL, h: `mailto:${EMAIL}` },
               { i: MapPin, l: "Office Address", v: ADDRESS, h: MAP },
               { i: Clock, l: "Service Timings", v: "24 Hours a Day · 7 Days a Week", h: undefined },

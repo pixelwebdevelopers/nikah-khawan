@@ -20,6 +20,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { SITE_CONFIG } from "@/config/site";
+import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 const qnaCategories = [
   {
@@ -249,7 +250,7 @@ function QnAPage() {
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <a
-                href={SITE_CONFIG.whatsappUrl}
+                href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-gold to-champagne px-7 py-3.5 text-xs sm:text-sm font-bold text-primary shadow-lg hover:brightness-105 transition"

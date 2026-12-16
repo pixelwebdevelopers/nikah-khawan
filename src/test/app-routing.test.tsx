@@ -75,4 +75,15 @@ describe("App routing", () => {
     expect(matches.at(-1)?.routeId).toBe("/blogs_/$slug");
     expect(post?.image).toBe("/images/blogs/best-mosques-nikah-karachi.jpg");
   });
+
+  it("resolves the Online Nikah step-by-step guide route and data", () => {
+    const slug = "how-online-nikah-works-step-by-step-guide";
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    const matches = router.matchRoutes(`/blogs/${slug}`);
+    const post = getBlogBySlug(slug);
+
+    expect(matches.at(-1)?.routeId).toBe("/blogs_/$slug");
+    expect(post?.image).toBe("/images/blogs/online-nikah-step-by-step-guide.jpg");
+  });
 });

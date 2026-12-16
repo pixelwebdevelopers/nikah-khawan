@@ -25,6 +25,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { SITE_CONFIG } from "@/config/site";
+import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export interface ServiceImage {
   src: string;
@@ -73,9 +74,9 @@ interface ServicePageDetailProps {
 }
 
 export function ServicePageDetail({ data }: ServicePageDetailProps) {
-  const whatsappUrl = `${SITE_CONFIG.whatsappUrl}?text=${encodeURIComponent(
+  const whatsappUrl = buildWhatsAppUrl(
     `Assalam-o-Alaikum, I am inquiring about *${data.title}* service.`,
-  )}`;
+  );
 
   return (
     <div className="relative overflow-hidden py-10 md:py-16">

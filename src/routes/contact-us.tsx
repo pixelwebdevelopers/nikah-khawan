@@ -16,6 +16,7 @@ import {
   Calendar,
 } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
+import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export const Route = createFileRoute("/contact-us")({
   head: () =>
@@ -131,7 +132,7 @@ I want to inquire/book a Nikah ceremony:
             </a>
 
             <a
-              href={SITE_CONFIG.whatsappUrl}
+              href={buildWhatsAppUrl()}
               target="_blank"
               rel="noreferrer"
               className="rounded-3xl border border-gold/25 bg-background p-6 shadow-soft transition hover:border-gold hover:shadow-md flex flex-col justify-between group"
@@ -395,7 +396,7 @@ I want to inquire/book a Nikah ceremony:
                 </a>
 
                 <a
-                  href={SITE_CONFIG.whatsappUrl}
+                  href={buildWhatsAppUrl()}
                   target="_blank"
                   rel="noreferrer"
                   className="flex-1 inline-flex items-center justify-center gap-2 rounded-full border border-gold/60 bg-pearl px-6 py-3 text-xs font-bold text-primary hover:bg-gold/15 transition"

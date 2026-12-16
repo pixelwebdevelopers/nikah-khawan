@@ -27,6 +27,7 @@ import {
 } from "lucide-react";
 import logo from "@/assets/logo.webp";
 import { SITE_CONFIG } from "@/config/site";
+import { getWhatsAppUrlForPath } from "@/lib/whatsapp";
 
 const btnPrimary =
   "inline-flex items-center justify-center gap-2 rounded-full border border-gold/70 bg-primary px-6 py-2.5 text-xs font-bold text-primary-foreground shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:border-champagne hover:shadow-lg active:translate-y-0";
@@ -40,6 +41,7 @@ export function SiteHeader() {
   const dropdownTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const routerState = useRouterState();
   const currentPath = routerState.location.pathname;
+  const whatsappHref = getWhatsAppUrlForPath(currentPath);
 
   // Mobile accordion states (all closed by default)
   const [openSection, setOpenSection] = useState<string | null>(null);
@@ -92,7 +94,7 @@ export function SiteHeader() {
             </a>
             <span className="opacity-40">|</span>
             <a
-              href={SITE_CONFIG.whatsappUrl}
+              href={whatsappHref}
               target="_blank"
               rel="noreferrer"
               className="flex items-center gap-1.5 text-champagne hover:underline"
@@ -134,7 +136,7 @@ export function SiteHeader() {
                 <span className="ml-1 text-gold">✦</span>
               </a>
               <a
-                href={SITE_CONFIG.whatsappUrl}
+                href={whatsappHref}
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center gap-1 font-semibold text-champagne hover:underline"
@@ -165,7 +167,7 @@ export function SiteHeader() {
                 <span className="ml-1 text-gold">✦</span>
               </a>
               <a
-                href={SITE_CONFIG.whatsappUrl}
+                href={whatsappHref}
                 target="_blank"
                 rel="noreferrer"
                 tabIndex={-1}
@@ -433,12 +435,7 @@ export function SiteHeader() {
 
           {/* Desktop Right CTA */}
           <div className="hidden lg:flex items-center gap-3">
-            <a
-              href={SITE_CONFIG.whatsappUrl}
-              target="_blank"
-              rel="noreferrer"
-              className={btnPrimary}
-            >
+            <a href={whatsappHref} target="_blank" rel="noreferrer" className={btnPrimary}>
               <MessageCircle className="h-4 w-4 text-champagne" />
               <span>Book Nikah</span>
             </a>
@@ -710,7 +707,7 @@ export function SiteHeader() {
         {/* Pinned Bottom Actions */}
         <div className="shrink-0 border-t border-gold/25 bg-background/98 p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-lg space-y-2.5">
           <a
-            href={SITE_CONFIG.whatsappUrl}
+            href={whatsappHref}
             target="_blank"
             rel="noreferrer"
             onClick={() => setSidebarOpen(false)}

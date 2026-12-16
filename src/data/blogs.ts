@@ -41,6 +41,148 @@ export interface BlogPost {
 
 export const BLOGS_DATA: BlogPost[] = [
   {
+    id: "how-online-nikah-works-step-by-step-guide",
+    slug: "how-online-nikah-works-step-by-step-guide",
+    title:
+      "How Online Nikah Works: Step-by-Step Guide (Google Meet, Witnesses, Certificate & NADRA)",
+    urduTitle:
+      "آن لائن نکاح کیسے ہوتا ہے؟ گوگل میٹ، گواہان، سرٹیفکیٹ اور نادرا رجسٹریشن کا مکمل طریقہ کار",
+    metaDescription:
+      "Complete guide to how Online Nikah works: advance booking, mutual Google Meet scheduling, Qazi-provided witnesses, verbal Khutbah Nikah vs. official certificate & NADRA registration.",
+    category: "Checklists & Guides",
+    readTime: "8 min read",
+    date: "December 2026",
+    updatedDate: "December 2026",
+    author: {
+      name: "Mufti Muhammad Salman",
+      role: "Islamic Jurisprudence Expert & Shariah Consultant",
+      avatar: "/logo.webp",
+    },
+    image: "/images/blogs/online-nikah-step-by-step-guide.jpg",
+    imageAlt:
+      "Qazi study desk with laptop displaying live Google Meet video call, open Form II Nikah register, fountain pen, brass seal, and headphones",
+    imageCaption:
+      "100% online Shariah-compliant Nikah via Google Meet with Qazi-provided witnesses, optional official Nikahnama certificate, and NADRA registration.",
+    badge: "Online Nikah Guide",
+    excerpt:
+      "Living in different countries or unable to travel for an in-person wedding? Our 100% Online Nikah service lets the bride and groom complete a valid Islamic Nikah over Google Meet with no physical presence required. Learn how advance booking, mutual scheduling, Qazi-provided witnesses, verbal Nikah vs. Nikahnama certificate, and separate-fee NADRA registration work.",
+    keyTakeaways: [
+      "No physical presence is required: the bride, groom, and Qazi connect live on Google Meet at a mutually agreed date and time after the advance booking fee is confirmed.",
+      "If the couple does not have witnesses available, the Qazi arranges two sane, adult Muslim witnesses (گواہان) on-site so every Shariah condition is properly fulfilled.",
+      "Choose between two clear options: a complete verbal Shariah Nikah (with Masnoon Khutbah and witnesses) OR a documented Nikah with an official Nikahnama certificate.",
+      "If you also want your marriage officially registered in NADRA (Computerized Marriage Registration Certificate / MRC), a separate NADRA & Union Council registration fee applies.",
+    ],
+    sections: [
+      {
+        heading: "1. What Is Online Nikah & Who Is It Designed For?",
+        paragraphs: [
+          "An Online Nikah (آن لائن نکاح) is a live, two-way video marriage ceremony conducted strictly according to Islamic Shariah without requiring the bride or groom to be physically present in the same room—or even the same country.",
+          "It is ideal for overseas Pakistanis in the UK, USA, Canada, UAE, Saudi Arabia, Europe, and Australia, couples separated by visa delays or work commitments, or families who want to formalize a lawful marriage contract (عقدِ نکاح) respectfully from the comfort of home.",
+        ],
+        callout: {
+          type: "tip",
+          title: "100% Remote via Google Meet",
+          text: "No physical travel to our office or Pakistan is required. Everything—from document verification and mutual scheduling to the Khutbah and verbal vows—can be completed entirely online via Google Meet.",
+        },
+      },
+      {
+        heading: "2. Step-by-Step Process: How Our Online Nikah Works",
+        paragraphs: [
+          "To keep the ceremony smooth, punctual, and free from technical or legal confusion, our Online Nikah follows a clear four-step workflow:",
+        ],
+        bulletPoints: [
+          "Step 1 — Advance Payment & Booking Confirmation: Once you contact our team on WhatsApp and select your package (verbal Nikah, Nikahnama certificate, or full NADRA registration), the agreed service fee is paid in advance to reserve your Qazi, witnesses, and time slot.",
+          "Step 2 — Mutual Time Scheduling Across Time Zones: After advance payment, the bride, groom, and Qazi mutually decide on a convenient date and time—accommodating international time zones (GMT, EST, PST, GST, AEST, or PKT).",
+          "Step 3 — Joining the Live Google Meet Session: At the scheduled time, our office shares a private Google Meet link. The Qazi, bride, and groom join live on video and audio, and identity details along with agreed Haq-Mehr (حق مہر) are confirmed.",
+          "Step 4 — Masnoon Khutbah, Witnesses & Ijab-o-Qubool: With two adult Muslim witnesses present, the Qazi recites the prophetic Khutbah-e-Nikah (خطبہ نکاح), explains mutual Islamic rights, and administers clear verbal Ijab-o-Qubool (ایجاب و قبول) followed by Dua-e-Khair (دعا خیر).",
+        ],
+      },
+      {
+        heading: "3. Witnesses Provided by the Qazi (No Extra Hassle for the Couple)",
+        paragraphs: [
+          "Under Islamic Shariah, a valid Nikah requires two sane, adult Muslim witnesses (گواہان) who hear the offer and acceptance directly. Many overseas couples worry when they are alone abroad without family or friends nearby to act as witnesses.",
+          "With our service, you do not need to arrange witnesses yourself if none are available. Our Qazi provides two qualified, adult Muslim witnesses physically present at our Karachi office who witness the live Google Meet proceedings and attest the marriage record.",
+        ],
+        callout: {
+          type: "quote",
+          title: "Islamic Principle of Witnessing & Representation",
+          text: "When two sane, adult Muslim witnesses clearly hear the live offer and acceptance—or witness the authorized Wakeel (وکیل) executing the marriage contract on behalf of the overseas spouse—the Nikah fulfills every Shariah requirement.",
+        },
+      },
+      {
+        heading: "4. Two Ways to Conduct Your Online Nikah: Verbal vs. Certificate & NADRA",
+        paragraphs: [
+          "Every couple's situation is different. Some only need an immediate Islamic Nikah before traveling or planning a formal wedding later, while others need official paperwork for passports and spouse visas. We support two clear pathways:",
+        ],
+        bulletPoints: [
+          "Option 1 — Verbal Shariah Nikah (زبانی شرعی نکاح): Conducted live on Google Meet with the Qazi reciting the proper Khutbah-e-Nikah, confirming Haq-Mehr, and administering verbal Ijab-o-Qubool in front of the witnesses. Your marriage is 100% valid in Islam from that moment.",
+          "Option 2 — Official Nikahnama Certificate (نکاح نامہ سرٹیفکیٹ): If you also want a written marriage certificate, our registered Nikah Registrar records the marriage in the official Form II register through authorized proxy representation (Tawkeel / وکیل) and provides your stamped Nikahnama (digital PDF scan plus optional courier).",
+          "Optional Add-On — Official NADRA Registration (نادرا میرج سرٹیفکیٹ): If you want your marriage officially entered into Pakistan's government database to obtain a Computerized NADRA Marriage Registration Certificate (MRC) for visas, passports, or FRC updates, a separate NADRA & Union Council registration fee applies.",
+        ],
+        callout: {
+          type: "important",
+          title: "Separate Fee for NADRA Registration",
+          text: "Please note that verbal Nikah / basic certificate issuance and official Union Council + NADRA MRC computerization are distinct steps. If you require NADRA registration, inform us at booking so the separate NADRA fee and required ID documents can be processed smoothly.",
+        },
+      },
+      {
+        heading: "5. What You Need Ready Before the Google Meet Call",
+        paragraphs: [
+          "Even though the ceremony takes place online, basic preparation ensures there are zero delays when the Qazi joins Google Meet:",
+        ],
+        bulletPoints: [
+          "Valid Identity Proof (18+ Age Verification): Clear photos of CNIC, Smart Card, NICOP, or Passport for both bride and groom confirming both are at least 18 years old under Pakistani statutory rules.",
+          "Agreed Haq-Mehr (حق مہر): Decide the exact dower amount in PKR, foreign currency, or gold weight and whether it is Prompt (Mu'ajjal) or Deferred (Mu'wajjal).",
+          "Wali / Family Consent (If Participating): If the bride's father or guardian (Wali) is joining the Google Meet call, share their details in advance so they can be included smoothly.",
+          "Stable Internet & Quiet Space: Ensure both bride and groom have clear audio/video on Google Meet so the Qazi and witnesses can hear every word of Ijab-o-Qubool without interruption.",
+          "Prior Marital Proof (If Applicable): For divorced or widowed applicants requesting official certificate or NADRA registration, keep the official NADRA Talaqnama or Death Certificate ready.",
+        ],
+      },
+      {
+        heading: "6. After the Ceremony: Digital Copies, Courier & Visa Readiness",
+        paragraphs: [
+          "Once the Google Meet Nikah and Dua conclude, your next steps depend on the option you selected:",
+        ],
+        bulletPoints: [
+          "Immediate Completion for Verbal Nikah: Your Shariah Nikah is complete upon Ijab-o-Qubool and Dua.",
+          "Nikahnama Certificate Delivery: If you opted for a certificate, we share a clear scanned copy promptly via WhatsApp/email and can dispatch physical stamped copies via tracked courier.",
+          "NADRA MRC & MOFA Attestation (Separate Fee): If you opted for NADRA registration, our team submits the official record to the Union Council to issue your QR-coded Computerized NADRA MRC—accepted worldwide for UK, USA, Canada, UAE, and Schengen spouse visas.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do the bride and groom need to be physically present anywhere for Online Nikah?",
+        a: "No. Everything is conducted 100% online via Google Meet. The bride and groom can join from different cities or different countries with zero physical travel required.",
+      },
+      {
+        q: "How is payment handled and when is the time decided?",
+        a: "The agreed fee is paid in advance to confirm the booking. Right after payment, we mutually decide on a date and time that suits the bride, groom, and Qazi across your respective time zones.",
+      },
+      {
+        q: "What if we do not have witnesses with us on the call?",
+        a: "No problem at all. Our Qazi provides two sane, adult Muslim witnesses on-site who observe the live Google Meet Nikah and fulfill all Shariah witnessing requirements.",
+      },
+      {
+        q: "Can we do only a verbal Nikah without paperwork, or get a certificate too?",
+        a: "Yes, both options are available. We can perform a proper verbal Shariah Nikah with Khutbah and witnesses, or we can also prepare and issue an official Nikahnama certificate if you need documentation.",
+      },
+      {
+        q: "Is NADRA registration included, or does it have a separate fee?",
+        a: "Official Union Council and NADRA Marriage Registration Certificate (MRC) processing carries a separate fee from the basic verbal Nikah. Let us know during booking if you want your marriage registered in NADRA as well.",
+      },
+      {
+        q: "How long does the Google Meet Online Nikah ceremony take?",
+        a: "The live Google Meet session—including identity verification, Arabic Khutbah-e-Nikah, Ijab-o-Qubool, and Dua-e-Khair—typically takes 20 to 30 minutes.",
+      },
+    ],
+    relatedSlugs: [
+      "is-online-nikah-valid-in-islam-shariah-conditions",
+      "nadra-marriage-certificate-karachi-guide",
+      "mofa-attestation-apostille-marriage-certificate-karachi-guide",
+    ],
+  },
+  {
     id: "best-mosques-for-nikah-in-karachi-permissions-timings-etiquette",
     slug: "best-mosques-for-nikah-in-karachi-permissions-timings-etiquette",
     title:

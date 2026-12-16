@@ -20,6 +20,7 @@ import {
   Landmark,
 } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
+import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 interface VideoItem {
   id: string;
@@ -304,7 +305,7 @@ function NikahVideosPage() {
                     </button>
 
                     <a
-                      href={SITE_CONFIG.whatsappUrl}
+                      href={buildWhatsAppUrl()}
                       target="_blank"
                       rel="noreferrer"
                       className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:text-gold transition"
@@ -329,7 +330,7 @@ function NikahVideosPage() {
             </p>
             <div className="pt-2 flex flex-wrap justify-center gap-3">
               <a
-                href={SITE_CONFIG.whatsappUrl}
+                href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-gold bg-primary px-7 py-3 text-xs sm:text-sm font-bold text-primary-foreground shadow-md transition hover:-translate-y-0.5"
@@ -412,7 +413,7 @@ function NikahVideosPage() {
                 </a>
 
                 <a
-                  href={SITE_CONFIG.whatsappUrl}
+                  href={buildWhatsAppUrl()}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-xs font-bold text-primary-foreground shadow-sm hover:brightness-105 transition"

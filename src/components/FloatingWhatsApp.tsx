@@ -1,7 +1,14 @@
+import { useRouterState } from "@tanstack/react-router";
 import { Phone, MessageCircle } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
+import { getWhatsAppUrlForPath } from "@/lib/whatsapp";
 
 export function FloatingWhatsApp() {
+  const currentPath = useRouterState({
+    select: (state) => state.location.pathname,
+  });
+  const whatsappHref = getWhatsAppUrlForPath(currentPath);
+
   return (
     <aside
       aria-label="Quick Contact Helplines"
@@ -37,7 +44,7 @@ export function FloatingWhatsApp() {
           </span>
         </div>
         <a
-          href={SITE_CONFIG.whatsappUrl}
+          href={whatsappHref}
           target="_blank"
           rel="noreferrer"
           aria-label="Contact Nikah Registrar on WhatsApp"
