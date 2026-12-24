@@ -41,6 +41,154 @@ export interface BlogPost {
 
 export const BLOGS_DATA: BlogPost[] = [
   {
+    id: "saudi-rules-regulations-for-nikah-in-makkah-madinah-guide",
+    slug: "saudi-rules-regulations-for-nikah-in-makkah-madinah-guide",
+    title:
+      "Saudi Rules & Guidelines for Nikah in Makkah & Madinah (2026): Visas, Permits & Haramain Conduct",
+    urduTitle:
+      "مکہ مکرمہ اور مدینہ منورہ میں نکاح کے سعودی قوانین، شرعی ضوابط اور حرمین شریفین کے لازمی آداب",
+    metaDescription:
+      "Complete 2026 guide to Saudi rules and Haramain guidelines for Nikah in Makkah & Madinah: Umrah visa vs. Iqama regulations, mosque conduct, photography bans & NADRA registration.",
+    category: "Legal Documentation",
+    readTime: "9 min read",
+    date: "December 2026",
+    updatedDate: "December 2026",
+    author: {
+      name: "Advocate Tariq Mahmood",
+      role: "High Court Advocate & Matrimonial Legal Counsel",
+      avatar: "/logo.webp",
+    },
+    image: "/images/blogs/makkah-madinah-nikah-rules.jpg",
+    imageAlt:
+      "Official green and gold Pakistani marriage legal dossier, brass notary seal, fountain pen, and Ajwa dates on mahogany desk with mosque minarets in background",
+    imageCaption:
+      "Understanding Saudi residency vs. Umrah visa marriage regulations, Haramain security conduct, and Pakistani Form II registration before your Makkah or Madinah Nikah.",
+    badge: "Haramain Rules & Law",
+    excerpt:
+      "Planning a Nikah in Masjid al-Haram (Makkah) or Masjid an-Nabawi (Madinah)? Beyond spiritual preparation, families must understand Saudi marriage regulations for Umrah vs. Iqama holders, Haramain security rules on crowds and cameras, Ihram prohibitions, and Pakistani statutory registration so your marriage is 100% lawful and globally recognized.",
+    keyTakeaways: [
+      "Saudi Ministry of Justice digital marriage registration (via Ma'zoon and Absher/Najiz) generally requires valid Saudi residency (Iqama) and pre-marital medical screening inside the Kingdom—Umrah and tourist visa holders are not issued local Saudi marriage contracts.",
+      "Under General Presidency guidelines inside Masjid al-Haram and Masjid an-Nabawi, large group gatherings, commercial camera rigs, tripods, and blocking Tawaf or Rawdah walkways are strictly prohibited.",
+      "No Nikah may be contracted while the bride, groom, or Wali is in the state of Ihram (Sahih Muslim 1409); always complete Umrah and exit Ihram (Tahallul) before solemnization.",
+      "Pakistani and overseas couples visiting on Umrah visas should coordinate with a Government Registered Pakistani Nikah Registrar in advance to secure official Form II registration, NADRA MRC, and MOFA Apostille.",
+    ],
+    sections: [
+      {
+        heading: "1. Why Understanding Saudi & Haramain Rules Prevents Wedding-Day Disruption",
+        paragraphs: [
+          "Every year, thousands of Pakistani and diaspora families travel to Makkah al-Mukarramah and Madinah al-Munawwarah hoping to solemnize a blessed Nikah near the Holy Kaaba or Masjid an-Nabawi. While the spiritual longing is deeply noble, arriving without understanding local Saudi administrative rules and Haramain mosque guidelines often leads to disappointment or unrecorded marriages.",
+          "Both the General Presidency for the Affairs of the Two Holy Mosques and the Saudi Ministry of Justice enforce clear regulations designed to protect worshipper safety, crowd flow, and statutory family records. Knowing these guidelines beforehand ensures a peaceful, dignified, and legally watertight ceremony.",
+        ],
+        callout: {
+          type: "important",
+          title: "Respecting Both Sacred & Statutory Laws",
+          text: "A valid Haramain Nikah requires harmony across three frameworks: (1) Islamic Shariah pillars and Ihram rules, (2) Saudi local visa and Haramain security guidelines, and (3) Pakistani statutory registration under the Muslim Family Laws Ordinance 1961.",
+        },
+      },
+      {
+        heading: "2. Saudi Residency (Iqama) vs. Umrah & Tourist Visa Regulations",
+        paragraphs: [
+          "The most critical legal distinction in Saudi Arabia is whether the couple holds valid Saudi residency (Iqama) or is visiting temporarily on an Umrah, visit, or tourist visa:",
+        ],
+        bulletPoints: [
+          "Saudi Citizens & Iqama Residents: Couples residing legally in Saudi Arabia must follow Saudi Ministry of Justice regulations, which include completing a government-approved pre-marital medical screening inside the Kingdom, booking a licensed Saudi Ma'zoon (marriage officiant), and authenticating the contract digitally through Absher / Najiz.",
+          "Foreign Nationals on Umrah or Tourist Visas: Short-term Umrah and tourist visitors do not hold local Saudi civil residency numbers (Iqama) and therefore cannot normally obtain an official Saudi court marriage contract or Ministry of Justice registration.",
+          "Solution for Visiting Pakistani Couples: Conducting a quiet, Shariah-compliant verbal ceremony in Makkah or Madinah while synchronizing official Form II registration with a Government Registered Pakistani Nikah Registrar guarantees you receive an authentic Pakistani Nikahnama and Computerized NADRA Marriage Registration Certificate (MRC).",
+          "Saudi Citizens Marrying Non-Saudis: Under Saudi law, a Saudi national marrying a non-Saudi citizen requires prior official interior/governorate marriage permission before any Saudi Ma'zoon can register the union.",
+        ],
+      },
+      {
+        heading: "3. Masjid al-Haram & Masjid an-Nabawi Conduct Guidelines (Haramain Etiquette)",
+        paragraphs: [
+          "Inside Masjid al-Haram (Makkah) and Masjid an-Nabawi (Madinah), security personnel strictly enforce crowd-management and sanctity protocols. Follow these essential guidelines so your family is never asked to disperse:",
+        ],
+        bulletPoints: [
+          "No Blocking of Tawaf, Sa'i, or Prayer Rows: Never hold a group gathering in the Mataf (circumambulation area), near the Maqam-e-Ibrahim, or along busy entrance corridors and Rawdah queues. Choose calm upper-floor areas in Makkah or quieter shaded Piazza courtyard zones in Madinah—or a private Haram-view hotel suite.",
+          "Strict Limits on Cameras, Tripods & Filming: Commercial photography equipment, tripods, gimbals, external microphones, and staged photo shoots are prohibited inside the Two Holy Mosques. Keep any personal smartphone use discreet and never film other worshippers.",
+          "Small, Quiet Family Attendance: Keep the gathering compact—ideally the groom, bride (if present), Wali, two witnesses, and immediate parents/elders—speaking in calm, low voices out of reverence for the sanctuary.",
+          "No Banners, Confetti, or Loose Food on Carpets: Decorative signs, floral petals, and scattering loose sweets or dates on prayer carpets violate Haramain cleanliness rules. Distribute packaged Madinah Ajwa dates discreetly outside carpeted prayer areas.",
+          "Adherence to Modest Dress & Purdah: All attendees must observe complete Islamic modesty; where female family members participate in public courtyard zones, maintain proper separation and dignity.",
+        ],
+      },
+      {
+        heading: "4. Mandatory Shariah & Ihram Regulations Before Solemnization",
+        paragraphs: [
+          "Islamic jurisprudence places strict boundaries on when a marriage contract may be executed during Umrah or Hajj:",
+        ],
+        bulletPoints: [
+          "Zero Nikah While in Ihram: Under unanimous Shariah consensus (Sahih Muslim, Hadith 1409), a person in the state of Ihram (Muhrim) cannot enter into a marriage contract, solemnize a marriage, or act as a Wali for another's marriage.",
+          "Complete Umrah & Tahallul First: If the couple arrives in Makkah in Ihram, they must first complete Tawaf, Sa'i, and hair trimming/shaving (Halq/Taqsir) to exit Ihram before holding the Nikah.",
+          "All Four Nikah Pillars Required: Explicit live Ijab-o-Qubool (offer and acceptance), verified Wali consent, two sane adult Muslim male witnesses, and mutually agreed Haq-Mehr (which may be specified in Saudi Riyals SAR, Gold, or PKR).",
+        ],
+        callout: {
+          type: "quote",
+          title: "Prophetic Ruling on Ihram & Marriage",
+          text: "'A Muhrim must neither marry nor give in marriage.' — Sahih Muslim (Hadith 1409). Scheduling your ceremony after exiting Ihram protects the absolute validity of your marriage contract.",
+        },
+      },
+      {
+        heading: "5. Pakistani Legal Rules & Hague Apostille for International Recognition",
+        paragraphs: [
+          "Even when the sacred vows are spoken in Makkah or Madinah, Pakistani statutory rules apply if the couple holds Pakistani citizenship or plans to use the marriage certificate for visas:",
+        ],
+        bulletPoints: [
+          "Minimum 18+ Age Compliance: Under the Sindh Child Marriage Restraint Act 2013, both bride and groom must be at least 18 years old with valid NADRA CNICs, Smart Cards, or NICOPs.",
+          "Bound 4-Copy Form II Registration: Under Section 5 of the Muslim Family Laws Ordinance (MFLO) 1961, the marriage must be entered into an official, serially numbered Form II register by a licensed Pakistani Nikah Registrar.",
+          "Power of Attorney (Tawkeel-e-Nikah) When Needed: If the ceremony is synchronized with our Karachi registrar office via live link while the couple is in Saudi Arabia, formal Wakeel authorization ensures seamless legal execution.",
+          "NADRA MRC & MOFA Apostille: Once registered at the Karachi Union Council, your Computerized NADRA MRC is eligible for Hague Apostille via MOFA Pakistan (apostille.mofa.gov.pk)—which is recognized by Saudi Arabia, the UK, USA, Canada, and Schengen states.",
+        ],
+      },
+      {
+        heading: "6. Pre-Travel Rules Checklist for Families Planning a Haramain Nikah",
+        paragraphs: [
+          "Before boarding your flight for Umrah, complete this practical preparation checklist with our Karachi office:",
+        ],
+        bulletPoints: [
+          "Contact our licensed Nikah Registrar 1 to 2 weeks before departure to verify passports, visas, CNICs/NICOPs, and witness details.",
+          "Agree in advance on Haq-Mehr (Columns 13–16), special conditions (Column 17), and Talaq-e-Tafweez (Column 18) so there is zero confusion during travel.",
+          "Choose a calm, compliant setting—such as a private Clock Tower (Abraj Al Bait) or Markazia hotel suite overlooking the Haram, or a quiet post-Umrah courtyard moment in Madinah.",
+          "Confirm whether you require expedited Union Council NADRA MRC issuance and MOFA Apostille upon completion.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Seamless Guidance From Karachi to Makkah & Madinah",
+          text: "Our senior Islamic scholars and Government Registered Nikah Registrars guide couples through every Shariah rule, Haramain etiquette requirement, and official Pakistani Form II & NADRA MRC registration step—so your sacred Haramain marriage is both spiritually blessed and legally protected worldwide.",
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: "Is it legal under Saudi rules to do Nikah in Makkah or Madinah on an Umrah visa?",
+        a: "Performing a quiet, respectful Sunnah Nikah (verbal Khutbah and Ijab-o-Qubool) after exiting Ihram is permissible in Islam. However, Saudi courts generally require an Iqama for local Saudi marriage registration, so Umrah visitors should register their marriage officially with a licensed Pakistani Nikah Registrar for a valid Nikahnama and NADRA MRC.",
+      },
+      {
+        q: "Can we take a professional photographer and tripod inside Masjid al-Haram or Masjid an-Nabawi for Nikah?",
+        a: "No. Haramain security regulations prohibit tripods, commercial camera rigs, lighting equipment, and disruptive group shoots inside the Two Holy Mosques. Keep any personal photos discreet and never block prayer rows or walkways.",
+      },
+      {
+        q: "Can a Nikah be performed in Makkah before completing Umrah while wearing Ihram?",
+        a: "No. Under Sahih Muslim (Hadith 1409), a person in Ihram cannot marry or act as a Wali for a marriage. You must complete Umrah and exit Ihram (Tahallul) first.",
+      },
+      {
+        q: "What if one or both partners live in Saudi Arabia on an Iqama?",
+        a: "Iqama residents seeking local Saudi registration must complete Saudi pre-marital medical screening and book a licensed Saudi Ma'zoon through the Ministry of Justice (Najiz/Absher) system. If they also need Pakistani Union Council / NADRA registration, our office can guide them on proper filing and attestation.",
+      },
+      {
+        q: "Is a Pakistani NADRA Marriage Certificate accepted in Saudi Arabia after a Haramain Nikah?",
+        a: "Yes. Once your marriage is registered at the Union Council and issued as a Computerized NADRA MRC with a MOFA Pakistan Hague Apostille (via apostille.mofa.gov.pk), it is internationally recognized for Saudi family visas and official records.",
+      },
+      {
+        q: "Where is the safest, calmest place to hold a Nikah ceremony in Makkah or Madinah?",
+        a: "Private hotel suites overlooking Masjid al-Haram (Abraj Al Bait / Jabal Omar) or Masjid an-Nabawi (Markazia), as well as quieter shaded Piazza courtyard zones in Madinah after exiting Ihram, offer full comfort for elders while respecting all Haramain crowd guidelines.",
+      },
+    ],
+    relatedSlugs: [
+      "nikah-in-makkah-and-madinah-during-umrah-complete-guide",
+      "mofa-attestation-apostille-marriage-certificate-karachi-guide",
+      "how-online-nikah-works-step-by-step-guide",
+    ],
+  },
+  {
     id: "how-online-nikah-works-step-by-step-guide",
     slug: "how-online-nikah-works-step-by-step-guide",
     title:

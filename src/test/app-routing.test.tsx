@@ -86,4 +86,15 @@ describe("App routing", () => {
     expect(matches.at(-1)?.routeId).toBe("/blogs_/$slug");
     expect(post?.image).toBe("/images/blogs/online-nikah-step-by-step-guide.jpg");
   });
+
+  it("resolves the Saudi rules for Makkah and Madinah Nikah guide route and data", () => {
+    const slug = "saudi-rules-regulations-for-nikah-in-makkah-madinah-guide";
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    const matches = router.matchRoutes(`/blogs/${slug}`);
+    const post = getBlogBySlug(slug);
+
+    expect(matches.at(-1)?.routeId).toBe("/blogs_/$slug");
+    expect(post?.image).toBe("/images/blogs/makkah-madinah-nikah-rules.jpg");
+  });
 });
