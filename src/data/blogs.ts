@@ -958,7 +958,7 @@ export const BLOGS_DATA: BlogPost[] = [
   {
     id: "how-to-verify-book-registered-nikah-khawan-karachi",
     slug: "how-to-verify-book-registered-nikah-khawan-karachi",
-    title: "Registered Nikah Khawan in Karachi: License Verification, Fees & Booking Guide (2026)",
+    title: "Registered Nikah Khawan in Karachi: License Verification, Fees & Booking Guide (2027)",
     urduTitle:
       "کراچی میں رجسٹرڈ نکاح خواں اور نکاح رجسٹرار کی تصدیق، سرکاری فیس اور محفوظ بکنگ کا مکمل طریقہ کار",
     metaDescription:
@@ -1016,7 +1016,7 @@ export const BLOGS_DATA: BlogPost[] = [
       {
         heading: "3. Warning Signs of Fake or Unregistered Nikah Khawans (And the Risks)",
         paragraphs: [
-          "During peak wedding seasons in Karachi, unauthorized middlemen and unverified agents often advertise low rates without holding an active government license. Watch closely for these warning signs:",
+          'During peak wedding seasons in Karachi, unauthorized middlemen and unverified agents often advertise low rates without holding an active government license. Watch closely for these warning signs—and for a step-by-step walkthrough of Form II registrar stamps and TMC verification, see this guide on <a href="https://bookmynikkah.com/resources/verify-nikah-khwan-union-council-license" target="_blank" rel="noopener">how to verify a Nikah Khawan\'s Union Council license</a>:',
         ],
         bulletPoints: [
           "Blank or Pre-Signed Loose Sheets: Refusing to bring the bound government register book to the venue or asking families to sign loose forms that will be 'entered at the office tomorrow.'",
@@ -1050,7 +1050,7 @@ export const BLOGS_DATA: BlogPost[] = [
       {
         heading: "5. Choosing the Right Venue Setup: Home, Hall, Mosque, Hotel, or Office",
         paragraphs: [
-          "A qualified Nikah Khawan adapts smoothly to your family's ceremony style while preserving full legal accuracy:",
+          'A qualified Nikah Khawan adapts smoothly to your family\'s ceremony style while preserving full legal accuracy. Platforms like <a href="https://bookmynikkah.com/" target="_blank" rel="noopener">BookMyNikah</a> also allow families to arrange home, mosque, or shadi hall ceremonies with verified registrars across major Pakistani cities:',
         ],
         bulletPoints: [
           "Nikah at Home (Drawing Room or Lawn): Ideal for intimate family gatherings, elderly grandparents, and calm Sunnah simplicity. Our registrar arrives at your residence with the official register, stamps, and ink pad.",
@@ -1075,7 +1075,7 @@ export const BLOGS_DATA: BlogPost[] = [
         heading: "7. 24/7 Verified Nikah Registrar Coverage Across All Karachi Districts",
         paragraphs: [
           "Whether your family is hosting a planned ceremony months ahead or needs an urgent registered Nikah Khawan within 45 to 60 minutes, our team of licensed Nikah Registrars, Darse Nizami Islamic scholars (led by Maulana Abdul Rehman, Qazi M. Rizwan, and Mufti Muhammad Salman), and High Court legal advisors (led by Advocate Tariq Mahmood) delivers complete Shariah authenticity and legal reliability.",
-          "We serve every major locality across Karachi—including DHA (Phases 1–8), Clifton, PECHS, Bahadurabad, Gulshan-e-Iqbal, Gulistan-e-Jauhar, North Nazimabad, Nazimabad, Federal B Area, Saddar, Korangi, Landhi, Malir, and Bahria Town Karachi—as well as overseas Pakistanis coordinating live Online Nikah or Makkah and Madinah documentation.",
+          'We serve every major locality across Karachi—including DHA (Phases 1–8), Clifton, PECHS, Bahadurabad, Gulshan-e-Iqbal, Gulistan-e-Jauhar, North Nazimabad, Nazimabad, Federal B Area, Saddar, Korangi, Landhi, Malir, and Bahria Town Karachi—as well as overseas Pakistanis coordinating live Online Nikah or Makkah and Madinah documentation. Couples who want pre-vetted, Union Council-licensed officiants can also book a <a href="https://bookmynikkah.com/traditional-nikah/karachi" target="_blank" rel="noopener">registered Nikah Khawan in Karachi</a> with transparent doorstep scheduling.',
         ],
         callout: {
           type: "quote",

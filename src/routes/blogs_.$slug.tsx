@@ -1,3 +1,4 @@
+import { Fragment, type ReactNode } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { buildPageSeo } from "@/lib/seo";
@@ -56,6 +57,43 @@ export const Route = createFileRoute("/blogs_/$slug")({
   },
   component: BlogPostComponent,
 });
+
+const INLINE_LINK_PATTERN =
+  /<a\s+href="(https?:\/\/[^"]+)"(?:\s+target="([^"]+)")?(?:\s+rel="([^"]+)")?\s*>([^<]+)<\/a>/g;
+
+function renderParagraphWithLinks(text: string): ReactNode {
+  const parts: ReactNode[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  INLINE_LINK_PATTERN.lastIndex = 0;
+  while ((match = INLINE_LINK_PATTERN.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push(text.slice(lastIndex, match.index));
+    }
+    const [, href, target, rel, label] = match;
+    parts.push(
+      <a
+        key={`${href}-${match.index}`}
+        href={href}
+        target={target || "_blank"}
+        rel={rel || "noopener"}
+        className="font-semibold text-primary underline decoration-gold/60 underline-offset-2 transition hover:text-gold"
+      >
+        {label}
+      </a>,
+    );
+    lastIndex = INLINE_LINK_PATTERN.lastIndex;
+  }
+
+  if (lastIndex === 0) {
+    return text;
+  }
+  if (lastIndex < text.length) {
+    parts.push(text.slice(lastIndex));
+  }
+  return parts.map((part, idx) => <Fragment key={idx}>{part}</Fragment>);
+}
 
 function BlogPostComponent() {
   const { post } = Route.useLoaderData();
@@ -220,7 +258,7 @@ function BlogPostComponent() {
                     key={pIdx}
                     className="text-sm sm:text-base text-muted-foreground leading-relaxed"
                   >
-                    {p}
+                    {renderParagraphWithLinks(p)}
                   </p>
                 ))}
 
